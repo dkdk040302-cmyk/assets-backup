@@ -111,6 +111,10 @@
         {
           "id": "img_669dd70a-988d-49bd-b93c-7b3fcdf6b0a3",
           "path": "assets/char_9fde486b-9fb3-4679-950b-21a1aef56c94/1e5183a725e64844ad96eb59035ed4e9.png"
+        },
+        {
+          "id": "img_6b57e6cf-fb2a-4e63-a97a-4c93f73164cb",
+          "path": "assets/char_9fde486b-9fb3-4679-950b-21a1aef56c94/5c5ee9fde6e049e5ac0354d86407cecb.png"
         }
       ]
     },
@@ -134,5 +138,5 @@
       "images": []
     }
   ],
-  "activeCharId": "char_cff65a8e-eb2c-43cd-91f2-bc777a6ecaf8"
+  "activeCharId": "char_9fde486b-9fb3-4679-950b-21a1aef56c94"
 }
