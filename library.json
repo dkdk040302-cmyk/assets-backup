@@ -152,7 +152,28 @@
     {
       "id": "char_62d0ea4d-c5fa-4cd5-afc6-ce021fb7820a",
       "name": "크리스마스",
-      "images": []
+      "images": [
+        {
+          "id": "img_8a1d915e-8038-40d5-a492-f947ec3a3bc6",
+          "path": "assets/char_62d0ea4d-c5fa-4cd5-afc6-ce021fb7820a/fa4fa0a61aaa49e3935682ce89d2909c.png"
+        },
+        {
+          "id": "img_c23498fa-ca2c-4dbd-be29-d0f63e22c6af",
+          "path": "assets/char_62d0ea4d-c5fa-4cd5-afc6-ce021fb7820a/10ba8d8f95984a0c9c7b9a61736579f8.png"
+        },
+        {
+          "id": "img_6cf1ba7e-082b-43a3-9e9e-94e63b8766e9",
+          "path": "assets/char_62d0ea4d-c5fa-4cd5-afc6-ce021fb7820a/de32fce77ffb43e3acf8faf463119af0.png"
+        },
+        {
+          "id": "img_f930a9d3-4309-4e9f-b555-6d5918aa6835",
+          "path": "assets/char_62d0ea4d-c5fa-4cd5-afc6-ce021fb7820a/e7bac7da77dc4cc4be92cba371b5d08e.png"
+        },
+        {
+          "id": "img_7179c8c3-1763-4569-9351-873aa02c5819",
+          "path": "assets/char_62d0ea4d-c5fa-4cd5-afc6-ce021fb7820a/70141c52cbd34388a826cc5af7a48807.png"
+        }
+      ]
     }
   ],
   "activeCharId": "char_62d0ea4d-c5fa-4cd5-afc6-ce021fb7820a"
